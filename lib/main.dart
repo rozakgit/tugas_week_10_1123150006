@@ -1,4 +1,6 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:tugas_week_10_1123150006/firebase_options.dart';
 import 'package:tugas_week_10_1123150006/pages/login_page.dart';
 
 main() async {
