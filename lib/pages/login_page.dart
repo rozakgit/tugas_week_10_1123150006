@@ -11,7 +11,7 @@ class MyLoginState extends State<MyLogin> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Dashboard"), actions: const []),
+      appBar: AppBar(title: const Text("Halaman Login"), actions: const []),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(10.0),
         child: Column(children: []),
